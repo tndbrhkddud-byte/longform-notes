@@ -1,6 +1,6 @@
 # 대본에서 AI 티 빼기
 
-AI가 쓴 내레이션을 말답게 고치는 법이다. 공개 스킬 [im-not-ai](https://github.com/epoko77-ai/im-not-ai)(MIT, Copyright (c) 2026 epoko77-ai)의 규칙에서 **소리로 듣는 글**에 맞는 것을 골라 고치고, 써 보며 알게 된 것을 더했다. 라이선스 원문은 `LICENSE-im-not-ai.txt`에 있다. 글로 읽는 칼럼이나 보고서라면 원래 스킬을 쓰는 편이 낫다.
+AI가 쓴 내레이션을 말답게 고치는 법이다. 공개 스킬 [im-not-ai](https://github.com/epoko77-ai/im-not-ai)(MIT, Copyright (c) 2026 epoko77-ai)의 규칙에서 **소리로 듣는 글**에 맞는 것을 골라 고치고, 써 보며 알게 된 것을 더했다. 라이선스 원문은 `licenses/im-not-ai.txt`에 있다. 글로 읽는 칼럼이나 보고서라면 원래 스킬을 쓰는 편이 낫다.
 
 ## 원칙
 1. **뜻은 그대로 둔다.** 사실, 숫자, 이름, 확실한 정도를 바꾸지 않는다.
