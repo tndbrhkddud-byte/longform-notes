@@ -1,0 +1,18 @@
+{
+  "name": "motion-parts",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/demo.jsx",
+    "render": "remotion render src/start.jsx start out/start.mp4",
+    "sheet": "node tools/sheet.mjs all out/all.png 4"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.551"
+  }
+}
